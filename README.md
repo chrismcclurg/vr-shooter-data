@@ -32,13 +32,15 @@ The resulting dataset supports research on:
 
 Each run is a folder of CSV files (shooter, people, doors and, in the robot study, robots) under
 `data/trajectories/`, indexed by `data/trajectories/runs.csv`. The repository holds 210 participant runs from four studies,
-the Parkland reconstruction, the school maps and the pedestrian tracks used as a modeling baseline.
+the Parkland reconstruction, maps of four schools, timelines of five real shootings and the pedestrian
+tracks used as a modeling baseline.
 See [data/README.md](data/README.md) for the layout and column definitions.
 
 Code that analyzes this data:
 
 - [vr-shooter-lstm](https://github.com/chrismcclurg/vr-shooter-lstm): trajectory prediction
 - [vr-shooter-hri](https://github.com/chrismcclurg/vr-shooter-hri): robot intervention study
+- [vr-shooter-des](https://github.com/chrismcclurg/vr-shooter-des): discrete-event simulation
 
 ## Publications and Citation
 
@@ -60,7 +62,7 @@ This dataset and study are part of a broader line of work on using virtual reali
 
 ## Responsible Use
 
-This dataset concerns a sensitive topic: school shootings and the evaluation of interventions intended to reduce harm. The data were collected in a controlled virtual environment using human subjects acting in a role-play capacity. They do not represent real attacker data.
+This dataset concerns a sensitive topic: school shootings and the evaluation of interventions intended to reduce harm. The data were collected in a controlled virtual environment using human subjects acting in a role-play capacity. The participant data do not represent real attacker data; `data/incidents/` is separate and describes real events.
 
 Researchers using this dataset should avoid interpretations that overstate ecological validity or imply that VR behavior perfectly reproduces real-world violence. The data are best interpreted as behavior elicited under a specific VR role-play protocol, not as direct observations of real-world attackers.
 
