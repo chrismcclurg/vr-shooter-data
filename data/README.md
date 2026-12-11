@@ -75,11 +75,16 @@ prediction) marks them inaccessible and `access_des` (discrete-event simulation)
 
 ## Incidents
 
-`incidents/<school>-<shooter>.csv` follows a shooter through a real event, one row per observation:
-`time` (clock time), `region` (room id in that building's `def.csv`), `target` and `victim` (room
-ids), plus the source reference (`diagram`, `frame` or `paragraph`) where there is one.
-`parkland-cruz-rooms-by-second.csv` lists, for each second, the rooms with people alive
-(`node_alive`) and with victims (`node_victim`).
+`incidents/<school>-<shooter>/` follows a shooter through a real event. Nodes are the room ids in that
+building's `def.csv`.
+
+| File | Columns |
+|---|---|
+| `shooter.csv` | `step, time, node`: one row per observation, with the clock time (`hh:mm:ss`) and the shooter's node |
+| `targets.csv` | `step, node_1, node_2, ...`: the target nodes, one row for every step |
+| `victims.csv` | `step, node_1, node_2, ...`: the victim nodes, one row for every step |
+
+Rows have as many `node_` columns as the busiest step needs; unused ones are empty.
 
 ## Loading
 
