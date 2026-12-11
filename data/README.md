@@ -70,9 +70,6 @@ One folder per building. Cells are 3 map units wide.
 `columbine/` also has `doors.csv` (door positions, Unity coordinates), `distances.csv` (distance for
 each path through three adjacent rooms) and `R1`, `R2` columns in `def.csv`.
 
-In `parkland/def.csv`, rooms 108, 118 and 128 differ between analyses: `access` (trajectory
-prediction) marks them inaccessible and `access_des` (discrete-event simulation) accessible.
-
 ## Incidents
 
 `incidents/<school>-<shooter>/` follows a shooter through a real event. Nodes are the room ids in that
