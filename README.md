@@ -6,13 +6,13 @@ This repository contains the dataset associated with a virtual reality study in 
 
 ## IJCAI-ECAI 2026 Open Science Materials
 
-This repository contains the data and code described in the paper “Studying the Effects of Robot Intervention on School Shooters in Virtual Reality” by C. A. McClurg and A. R. Wagner, to appear in the Proceedings of the IJCAI-ECAI 2026 Special Track on Human-Centred Artificial Intelligence: Multidisciplinary Contours and Challenges of Next-Generation AI Research and Applications.
+This repository contains the data described in the paper “Studying the Effects of Robot Intervention on School Shooters in Virtual Reality” by C. A. McClurg and A. R. Wagner, to appear in the Proceedings of the IJCAI-ECAI 2026 Special Track on Human-Centred Artificial Intelligence: Multidisciplinary Contours and Challenges of Next-Generation AI Research and Applications.
 
 Special Track Call: https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-human-centred-ai/
 
 Pre-registered hypotheses: https://osf.io/hxfjq/
 
-Supplementary material is available [here](supplementary/IJCAI26_robotsDistract_supplementary.pdf).
+Supplementary material is available [here](supplementary/IJCAI26_robotsDistract_supplemental.pdf).
 
 ## Overview
 
@@ -30,17 +30,15 @@ The resulting dataset supports research on:
 
 ## Dataset
 
-This repository includes participant data from the VR shooter study, along with supporting files for interpreting the dataset. Depending on the file, the dataset may include variables such as:
+Each run is a folder of CSV files (shooter, people, doors and, in the robot study, robots) under
+`data/trajectories/`, indexed by `data/trajectories/runs.csv`. The repository holds 210 participant runs from four studies,
+the Parkland reconstruction, the school maps and the pedestrian tracks used as a modeling baseline.
+See [data/README.md](data/README.md) for the layout and column definitions.
 
-- Participant identifier
-- Trial or scenario identifier
-- Experimental condition
-- Timestamped position data
-- Firing-related events
-- Victim-related events
-- Robot positions
+Code that analyzes this data:
 
-The exact file structure may vary by release. Researchers should review the accompanying data dictionary or file-specific documentation for details on variable names, units, and data formats.
+- [vr-shooter-lstm](https://github.com/chrismcclurg/vr-shooter-lstm): trajectory prediction
+- [vr-shooter-hri](https://github.com/chrismcclurg/vr-shooter-hri): robot intervention study
 
 ## Publications and Citation
 
