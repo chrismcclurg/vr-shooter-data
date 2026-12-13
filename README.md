@@ -6,7 +6,7 @@ This repository contains the dataset associated with a virtual reality study in 
 
 ## IJCAI-ECAI 2026 Open Science Materials
 
-This repository contains the data described in the paper “Studying the Effects of Robot Intervention on School Shooters in Virtual Reality” by C. A. McClurg and A. R. Wagner, to appear in the Proceedings of the IJCAI-ECAI 2026 Special Track on Human-Centred Artificial Intelligence: Multidisciplinary Contours and Challenges of Next-Generation AI Research and Applications.
+This repository contains the data described in the paper “Studying the Effects of Robot Distraction on School Shooter Behavior Using Virtual Reality” by C. A. McClurg and A. R. Wagner, published in the Proceedings of the IJCAI-ECAI 2026 Special Track on Human-Centred Artificial Intelligence: Multidisciplinary Contours and Challenges of Next-Generation AI Research and Applications.
 
 Special Track Call: https://2026.ijcai.org/ijcai-ecai-2026-call-for-papers-human-centred-ai/
 
@@ -44,21 +44,21 @@ Code that analyzes this data:
 
 ## Publications and Citation
 
-This dataset accompanies the following paper: [Paper link placeholder](LINK_TO_PAPER)
+This dataset accompanies the following paper: [Studying the Effects of Robot Distraction on School Shooter Behavior Using Virtual Reality](https://doi.org/10.24963/ijcai.2026/851)
 
 ### Primary Dataset Citation
 
 If you use this dataset, please cite:
 
-> C. A. McClurg and A. R. Wagner, “Studying the Effects of Robot Intervention on School Shooters in Virtual Reality,” in *Proceedings of the International Joint Conference on Artificial Intelligence (IJCAI’26)*, Bremen, Germany, Aug. 2026.
+> C. A. McClurg and A. R. Wagner, “Studying the Effects of Robot Distraction on School Shooter Behavior Using Virtual Reality,” in *Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence (IJCAI-ECAI 2026)*, pp. 7658–7666, 2026. [10.24963/ijcai.2026/851](https://doi.org/10.24963/ijcai.2026/851)
 
 ### Related Publications
 
 This dataset and study are part of a broader line of work on using virtual reality and simulation to model school shooter behavior and evaluate intervention strategies:
 
-> C. A. McClurg and A. R. Wagner, “Using Virtual Reality to Simulate and Study the Movements of School Shooters,” in *Proc. 2025 Annu. Modeling Simulation Conf. (ANNSIM’25)*, Madrid, Spain, May 2025.
+> C. A. McClurg and A. R. Wagner, “Using Virtual Reality to Simulate and Study the Movements of School Shooters,” in *Proc. 2025 Annu. Modeling Simulation Conf. (ANNSIM’25)*, Madrid, Spain, May 2025. [IEEE Xplore](https://ieeexplore.ieee.org/document/11118908/)
 
-> C. A. McClurg and A. R. Wagner, “Developing Shooter Movement Models from Virtual Reality Simulation,” *SIMULATION: Transactions of the Society for Modeling and Simulation International*, accepted for publication, 2026.
+> C. A. McClurg and A. R. Wagner, “Developing Shooter Movement Models from Virtual Reality Simulation,” *SIMULATION: Transactions of the Society for Modeling and Simulation International*, vol. 102, no. 11, pp. 755–778, 2026. [10.1177/00375497261451740](https://doi.org/10.1177/00375497261451740)
 
 ## Responsible Use
 

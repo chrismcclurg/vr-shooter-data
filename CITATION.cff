@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the paper below."
+type: dataset
+title: "vr-shooter-data"
+authors:
+  - family-names: McClurg
+    given-names: "Christopher A."
+license: CC-BY-4.0
+repository-code: "https://github.com/chrismcclurg/vr-shooter-data"
+preferred-citation:
+  type: conference-paper
+  title: "Studying the Effects of Robot Distraction on School Shooter Behavior Using Virtual Reality"
+  authors:
+    - family-names: McClurg
+      given-names: "Christopher A."
+    - family-names: Wagner
+      given-names: "Alan R."
+  collection-title: "Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence"
+  start: 7658
+  end: 7666
+  year: 2026
+  doi: 10.24963/ijcai.2026/851
