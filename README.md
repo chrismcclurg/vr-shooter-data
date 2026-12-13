@@ -90,7 +90,7 @@ For modeling purposes, we recommend:
 
 ## License
 
-Please see the repository license for permitted uses of the data and associated materials.
+Copyright (c) 2025 Chris McClurg. The data and associated materials in this repository are licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). You may share and adapt them for any purpose, including commercially, as long as you give credit, link to the license and say if you made changes. To give credit, cite the primary dataset citation above and link to this repository. The full terms are in [LICENSE](LICENSE).
 
 ## Contact
 
